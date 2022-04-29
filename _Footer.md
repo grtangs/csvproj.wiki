@@ -5,3 +5,5 @@ Total records COMPARED :: 5
 Count of records PASSED in comparison :: 2
 Count of records FAILED in comparison :: 2
 Count of records NOT FOUND :: 1
+List of columns with value mismatch :: Submitting Entity ID
+
